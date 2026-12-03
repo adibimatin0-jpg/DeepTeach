@@ -34,3 +34,4 @@ Thanks for helping make DeepTeach better. Small, focused contributions are the e
 4. By contributing you agree your work is released under the [MIT License](LICENSE).
 
 Be kind and constructive. Learners of all levels use this project.
+Maintained by Matin Adibi Sedeh.
