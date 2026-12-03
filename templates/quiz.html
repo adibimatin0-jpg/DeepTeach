@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>DeepTeach · Interactive MCQ Quiz</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="deepteach.css">
+<style>
+  .wrap { width: 1280px; min-height: 930px; display:flex; flex-direction:column; }
+  .body { padding: 26px 40px 34px; flex:1; display:grid; grid-template-columns: 1fr 340px; gap: 30px; align-items:start; }
+  .levels { display:flex; gap:12px; align-items:center; margin-bottom: 18px; }
+  .lv { font-family: var(--font-display); font-weight:800; font-size:12px; padding: 9px 16px; border: var(--bw) solid var(--ink); border-radius: 999px; background: var(--paper); box-shadow: var(--shadow-sm); cursor:pointer; }
+  .lv.on { transform: translate(-1px,-1px) rotate(-1deg); }
+  .lv.m.on { background: var(--lvl-medium); } .lv.a.on { background: var(--lvl-advanced); color:#fff; } .lv.v.on { background: var(--lvl-veteran); }
+  .prog { display:flex; gap:6px; margin: 4px 0 18px; } .prog i { flex:1; height: 14px; border: 2.5px solid var(--ink); border-radius: 6px; background: var(--paper); }
+  .prog i.done { background: var(--mint); } .prog i.cur { background: var(--yellow); }
+  .qhead { display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px; }
+  .stem { font-size: 19px; font-weight: 600; line-height: 1.4; margin: 0 0 18px; }
+  .opts { display:flex; flex-direction:column; gap: 12px; }
+  .opt { display:flex; gap: 14px; align-items:center; padding: 13px 16px; background: var(--paper); border: var(--bw) solid var(--ink); border-radius: 12px; box-shadow: var(--shadow-sm); font-size: 15px; cursor: pointer; transition: transform .08s, box-shadow .08s; }
+  .opt:hover { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 var(--ink); }
+  .opt .k { flex:none; width: 34px; height: 34px; display:grid; place-items:center; font-family: var(--font-display); font-weight:900; font-size: 14px; background: var(--yellow); border: 2.5px solid var(--ink); border-radius: 9px; }
+  .opt.correct { background: #BFF5E1; } .opt.correct .k { background: var(--mint); }
+  .opt.wrong { background: #FFD0DC; } .opt.wrong .k { background: var(--pink); }
+  .opt .tick { margin-left:auto; white-space:nowrap; flex:none; font-family: var(--font-display); font-weight:900; font-size: 12px; }
+  .side > * + * { margin-top: 22px; }
+  .stat { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+  .stat div { border: 2.5px solid var(--ink); border-radius: 10px; padding: 8px 10px; background: var(--paper); font-size: 11px; font-family: var(--font-mono); }
+  .stat b { display:block; font-family: var(--font-display); font-size: 15px; margin-bottom:2px; }
+  ul.w { padding-left: 18px; margin: 8px 0 0; font-size: 13px; }
+</style></head>
+<body><div class="page wrap">
+  <div class="halftone" style="--c:#FF4F81;--o:.8;top:76px;right:0;width:380px;height:220px;--dir:225deg"></div>
+  <header class="dt-header"><img src="../assets/brand/logo.svg" alt="DeepTeach">
+    <div class="dt-meta"><span class="sticker ink">MILESTONE QUIZ</span><span class="sticker paper">Kidney · headings 1–4</span></div></header>
+  <main class="body">
+    <section>
+      <div class="levels"><span class="eyebrow" style="margin-right:6px">Level</span>
+        <span class="lv m">MEDIUM</span><span class="lv a on">ADVANCED</span><span class="lv v">VETERAN</span></div>
+      <div class="prog"><i class="done"></i><i class="done"></i><i class="cur"></i><i></i><i></i></div>
+      <div class="card" style="padding:22px 24px">
+        <div class="qhead"><span class="eyebrow">Question 3 of 5 · MCQ</span><span class="sticker advanced">ADVANCED</span></div>
+        <p class="stem">Using only the venous anatomy in the notes, which statement best explains why dilatation of the left pampiniform plexus is more common on the left than on the right?</p>
+        <div class="opts" id="opts">
+          <div class="opt" data-k="A"><span class="k">A</span>The left kidney lies higher than the right, so its vein is compressed by the liver.</div>
+          <div class="opt correct" data-k="B"><span class="k">B</span>The left gonadal vein drains into the left renal vein, whereas the right drains into the IVC.<span class="tick">✓ CORRECT</span></div>
+          <div class="opt" data-k="C"><span class="k">C</span>The left renal artery is an end artery, so venous pressure rises in the gonadal vein.</div>
+          <div class="opt" data-k="D"><span class="k">D</span>The left renal pelvis lies anterior to the left renal vein and obstructs gonadal drainage.</div>
+        </div>
+      </div>
+      <div class="bubble" style="margin-top:30px" id="fb"><b>Nice link-up.</b> Two headings joined: the left renal vein's tributaries + the right gonadal vein's separate route to the IVC. <span class="src">Source · Renal veins</span></div>
+    </section>
+    <aside class="side">
+      <div class="card yellow"><span class="eyebrow">Checkpoint score</span>
+        <div style="font-family:var(--font-display);font-weight:900;font-size:40px;margin-top:4px">2 / 2</div>
+        <div class="stat"><div><b>Medium</b>1 of 1</div><div><b>Advanced</b>1 of 1</div></div></div>
+      <div class="weak-box"><span class="eyebrow">Weak points logged this unit → handout</span>
+        <ul class="w"><li>Order of coverings (Medium)</li><li>Fascia open inferiorly (Veteran)</li></ul></div>
+      <div class="card sm"><span class="eyebrow">Shortcuts</span><div style="margin-top:8px;font-size:13px"><span class="kbd">A</span> <span class="kbd">B</span> <span class="kbd">C</span> <span class="kbd">D</span> answer &nbsp;·&nbsp; <span class="kbd">→</span> next</div></div>
+    </aside>
+  </main>
+  <footer class="dt-footer"><span><b>DeepTeach</b> · answers graded against your source</span><span>Medium · Advanced · Veteran</span></footer>
+</div>
+<script>
+  // tiny interactive behaviour: click an option to grade it (the key is B in this sample)
+  document.querySelectorAll('#opts .opt').forEach(o => o.addEventListener('click', () => {
+    document.querySelectorAll('#opts .opt').forEach(x => x.classList.remove('correct','wrong'));
+    o.classList.add(o.dataset.k === 'B' ? 'correct' : 'wrong');
+    document.querySelector('#opts .opt[data-k=B]').classList.add('correct');
+  }));
+</script></body></html>

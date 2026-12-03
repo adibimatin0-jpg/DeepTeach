@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>DeepTeach · High-Yield Exam Map</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="deepteach.css">
+<style>
+  .wrap { width: 1280px; min-height: 780px; display:flex; flex-direction:column; }
+  .body { padding: 26px 40px 34px; flex:1; display:grid; grid-template-columns: 1fr 360px; gap: 30px; align-items:start; }
+  .row { display:grid; grid-template-columns: 56px 1.05fr 1.5fr 150px; gap: 16px; align-items:center; padding: 14px 16px; margin-bottom: 14px; }
+  .n { width: 40px; height: 40px; display:grid; place-items:center; font-family: var(--font-display); font-weight:900; background: var(--ink); color: var(--yellow); border-radius: 10px; }
+  .h b { display:block; font-family: var(--font-display); font-size: 14px; font-weight:800; } .h .src { display:block; margin-top:3px; }
+  .arch { font-size: 13px; } .arch span { display:inline-block; font-size: 11px; font-weight:700; border: 2px solid var(--ink); border-radius: 6px; padding: 1px 7px; margin: 2px 4px 2px 0; background: var(--paper); }
+  .yield { display:flex; gap: 5px; } .yield i { flex:1; height: 18px; border: 2.5px solid var(--ink); border-radius: 5px; background: var(--paper); }
+  .yield.hi i.on { background: var(--pink); } .yield.mid i.on { background: var(--yellow); } .yield.lo i.on { background: var(--mint); }
+  .ylab { font-family: var(--font-mono); font-size: 10px; font-weight:700; letter-spacing:.1em; margin-top: 4px; }
+  .prof li { margin: 6px 0; font-size: 13px; } .prof ul { padding-left: 18px; margin: 10px 0 0; }
+</style></head>
+<body><div class="page wrap">
+  <div class="halftone" style="--c:#FFD60A;--o:1;top:76px;right:0;width:360px;height:200px;--dir:225deg"></div>
+  <header class="dt-header"><img src="../assets/brand/logo.svg" alt="DeepTeach">
+    <div class="dt-meta"><span class="sticker ink">HIGH-YIELD MAP</span><span class="sticker paper">Kidney · built from sample questions</span></div></header>
+  <main class="body">
+    <section>
+      <div style="margin-bottom:18px"><div class="eyebrow">Phase 2 · exam-aligned curriculum mapping</div>
+        <h1 style="margin-top:6px">Where the <span style="background:var(--pink);padding:0 8px;border:var(--bw) solid var(--ink);border-radius:8px;display:inline-block;transform:rotate(-1.5deg)">marks</span> hide</h1></div>
+      <div class="card row"><div class="n">1</div><div class="h"><b>Position &amp; coverings</b><span class="src">4 layers · fascia fusion</span></div>
+        <div class="arch"><span>sequence</span><span>exception</span> "Which layer lies outside…?"</div><div><div class="yield mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div><div class="ylab">MEDIUM YIELD</div></div></div>
+      <div class="card row"><div class="n">2</div><div class="h"><b>Hilum &amp; relations</b><span class="src">V-A-P order · right vs left</span></div>
+        <div class="arch"><span>anatomical relation</span><span>comparison</span> "Which organ lies anterior to…?"</div><div><div class="yield hi"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="ylab">HIGH YIELD</div></div></div>
+      <div class="card row"><div class="n">3</div><div class="h"><b>Renal veins</b><span class="src">tributaries · gonadal drainage</span></div>
+        <div class="arch"><span>clinical vignette</span><span>left vs right</span> "Why is it commoner on the left?"</div><div><div class="yield hi"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="ylab">HIGH YIELD</div></div></div>
+      <div class="card row"><div class="n">4</div><div class="h"><b>Blood supply</b><span class="src">5 segmental end arteries</span></div>
+        <div class="arch"><span>mechanism</span><span>consequence</span> "What follows if one is occluded?"</div><div><div class="yield mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div><div class="ylab">MEDIUM YIELD</div></div></div>
+      <div class="card row"><div class="n">5</div><div class="h"><b>Surface marking &amp; histology</b><span class="src">not seen in sample questions</span></div>
+        <div class="arch"><span>recall</span> Low priority — revisit after the above.</div><div><div class="yield lo"><i class="on"></i><i></i><i></i><i></i></div><div class="ylab">LOWER YIELD</div></div></div>
+    </section>
+    <aside>
+      <div class="card yellow prof"><span class="eyebrow">Instructor profile · detected</span>
+        <ul><li>Favours <b>clinical vignettes</b> over pure recall</li><li>Likes <b>left vs right</b> contrasts</li><li>Tests <b>exceptions</b> and sequence</li></ul></div>
+      <div class="bubble" style="margin-top:34px"><b>Tutor note.</b> I'll weight the Socratic checks towards headings 2 and 3, and write Advanced items for them first.</div>
+      <div class="card sm" style="margin-top:30px"><span class="eyebrow">Based on</span><div style="margin-top:6px;font-size:13px">Your 6 sample questions + the uploaded chapter. Yield marks are heuristic, not statistics.</div></div>
+    </aside>
+  </main>
+  <footer class="dt-footer"><span><b>DeepTeach</b> · exam-aligned curriculum mapping</span><span>Phase 2</span></footer>
+</div></body></html>

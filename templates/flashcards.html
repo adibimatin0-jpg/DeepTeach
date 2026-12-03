@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>DeepTeach · Flashcards</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="deepteach.css">
+<style>
+  .wrap { width: 1280px; min-height: 880px; display:flex; flex-direction:column; }
+  .body { padding: 26px 40px 34px; flex:1; display:flex; flex-direction:column; gap: 22px; }
+  .toprow { display:flex; justify-content:space-between; align-items:center; }
+  .seg { display:inline-flex; border: var(--bw) solid var(--ink); border-radius: 12px; overflow:hidden; box-shadow: var(--shadow-sm); font-family: var(--font-display); font-size: 12px; font-weight: 800; }
+  .seg span { padding: 10px 18px; background: var(--paper); } .seg span.on { background: var(--ink); color: var(--yellow); }
+  .pairs { display:grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .pair { display:grid; grid-template-columns: 1fr 34px 1fr; align-items:center; }
+  .fc { min-height: 210px; display:flex; flex-direction:column; justify-content:space-between; }
+  .fc .side { font-family: var(--font-mono); font-size: 10px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; display:flex; justify-content:space-between; }
+  .fc .q { font-family: var(--font-display); font-weight: 800; font-size: 17px; line-height: 1.25; }
+  .fc ul { margin: 0; padding-left: 17px; font-size: 13px; } .fc li { margin: 3px 0; }
+  .arrow { text-align:center; font-family: var(--font-display); font-weight:900; font-size: 24px; }
+  .rgrid { display:grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .rc { display:flex; flex-direction:column; gap: 10px; }
+  .rc .fc { min-height: 92px; padding: 12px 14px; box-shadow: var(--shadow-sm); }
+  .rc .clue { font-size: 14px; font-weight: 700; }
+  .rc .ans { font-family: var(--font-display); font-weight: 900; font-size: 16px; }
+</style></head>
+<body><div class="page wrap">
+  <div class="halftone" style="--c:#3D5AFE;--o:.5;top:80px;left:0;width:340px;height:200px;--dir:45deg"></div>
+  <header class="dt-header"><img src="../assets/brand/logo.svg" alt="DeepTeach">
+    <div class="dt-meta"><span class="sticker ink">FLASHCARDS</span><span class="sticker paper">Kidney · 12 cards</span></div></header>
+  <main class="body">
+    <div class="toprow"><div><div class="eyebrow">Dual-mode · Snell's Clinical Anatomy — Abdomen</div><h1 style="margin-top:6px">Two ways to <span style="background:var(--yellow);padding:0 8px;border:var(--bw) solid var(--ink);border-radius:8px;display:inline-block;transform:rotate(-1.5deg)">remember</span></h1></div>
+      <div class="seg"><span class="on">Learning cards</span><span>Review cards</span></div></div>
+
+    <section><span class="section-title">LEARNING CARDS · concept → full explanation</span>
+      <div class="pairs" style="margin-top:18px">
+        <div class="pair">
+          <div class="card yellow fc"><div class="side"><span>Front</span><span>#03</span></div><div class="q">Why does the right kidney lie lower than the left?</div><span class="sticker medium" style="align-self:flex-start">MEDIUM</span></div>
+          <div class="arrow">→</div>
+          <div class="card fc"><div class="side"><span>Back</span><span class="src">Position</span></div>
+            <ul><li>Both kidneys are <b>retroperitoneal</b>.</li><li>The <b>liver</b> sits above the right kidney and pushes it down.</li><li>Result: right hilum and lower pole sit lower.</li></ul></div>
+        </div>
+        <div class="pair">
+          <div class="card mint fc"><div class="side"><span>Front</span><span>#07</span></div><div class="q">Name the coverings from the parenchyma outward.</div><span class="sticker medium" style="align-self:flex-start">MEDIUM</span></div>
+          <div class="arrow">→</div>
+          <div class="card fc"><div class="side"><span>Back</span><span class="src">Coverings</span></div>
+            <ul><li><b>1</b> Fibrous capsule</li><li><b>2</b> Perirenal fat</li><li><b>3</b> Renal fascia</li><li><b>4</b> Pararenal fat</li></ul></div>
+        </div>
+      </div></section>
+
+    <section><span class="section-title" style="background:var(--yellow);color:var(--ink);box-shadow:4px 4px 0 var(--ink)">REVIEW CARDS · clue → one phrase</span>
+      <div class="rgrid" style="margin-top:18px">
+        <div class="rc"><div class="card paper fc"><div class="side"><span>Clue</span></div><div class="clue">Hilum order, front → back</div></div><div class="card pink fc"><div class="ans">Vein · Artery · Pelvis</div></div></div>
+        <div class="rc"><div class="card paper fc"><div class="side"><span>Clue</span></div><div class="clue">Left gonadal vein drains into…</div></div><div class="card cobalt fc"><div class="ans">Left renal vein</div></div></div>
+        <div class="rc"><div class="card paper fc"><div class="side"><span>Clue</span></div><div class="clue">Segmental renal arteries are…</div></div><div class="card mint fc"><div class="ans">End arteries (×5)</div></div></div>
+        <div class="rc"><div class="card paper fc"><div class="side"><span>Clue</span></div><div class="clue">Fascia is open where?</div></div><div class="card lavender fc"><div class="ans">Inferiorly</div></div></div>
+      </div></section>
+  </main>
+  <footer class="dt-footer"><span><b>DeepTeach</b> · learning cards explain · review cards drill</span><span>Tap a card to flip</span></footer>
+</div></body></html>
