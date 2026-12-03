@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>DeepTeach banner</title>
+<link rel="stylesheet" href="../../templates/deepteach.css">
+<style>
+  .b { width:1280px; height:640px; position:relative; overflow:hidden; background: var(--cream); }
+  .b::before { content:""; position:absolute; inset:0; background-image: radial-gradient(rgba(13,13,13,.12) 1.4px, transparent 1.6px); background-size: 16px 16px; }
+  .logo { position:absolute; left:70px; top:70px; height:96px; }
+  h1 { position:absolute; left:70px; top:206px; font-size: 56px; line-height: 1.12; width: 700px; letter-spacing:-.02em; }
+  h1 mark { background: var(--yellow); padding: 0 12px; border:4px solid var(--ink); border-radius: 12px; display:inline-block; box-shadow:6px 6px 0 var(--ink); transform: rotate(-1.5deg); margin-right:6px }
+  .sub { position:absolute; left:70px; top:386px; width:540px; font-size: 20px; font-weight:500; line-height:1.4; }
+  .chips { position:absolute; left:70px; top:530px; display:flex; gap:16px; }
+  .chips .sticker { font-size: 15px; padding: 9px 18px; border-width:3px; box-shadow:4px 4px 0 var(--ink); }
+  .c1 { position:absolute; right:70px; top:60px; width:430px; transform: rotate(2.5deg); padding:22px 24px; }
+  .c2 { position:absolute; right:290px; top:350px; width:350px; transform: rotate(-3deg); background: var(--mint); padding:16px 18px; }
+  .c3 { position:absolute; right:60px; top:440px; width:290px; transform: rotate(-2deg); font-size:14px; padding:12px 16px; }
+  .opt { display:flex; gap:10px; align-items:center; padding: 8px 10px; margin-top:8px; border:var(--bw) solid var(--ink); border-radius:10px; font-size:14px; background:var(--paper); box-shadow:var(--shadow-sm) }
+  .opt .k { width:26px;height:26px;display:grid;place-items:center;background:var(--yellow);border:2.5px solid var(--ink);border-radius:7px;font-family:var(--font-display);font-weight:900;font-size:12px; flex:none }
+  .opt.ok { background:#BFF5E1 } .opt.ok .k { background: var(--mint) }
+</style></head><body>
+<div class="b">
+  <div class="halftone" style="--c:#3D5AFE;--o:.9;right:0;bottom:0;width:520px;height:300px;--dir:315deg"></div>
+  <img class="logo" src="../brand/logo.svg" alt="DeepTeach">
+  <h1>Learn it <mark>deep.</mark><br>Prove it. Move on.</h1>
+  <div class="sub">An adaptive, mastery-based tutor skill for AI agents. Textbooks &amp; PDFs in — Socratic lessons, question banks, flashcards and review handouts out.</div>
+  <div class="chips"><span class="sticker medium">MEDIUM</span><span class="sticker advanced">ADVANCED</span><span class="sticker veteran">VETERAN</span><span class="sticker ink">MIT · open source</span></div>
+  <div class="card c1"><div style="display:flex;justify-content:space-between;align-items:center"><span class="eyebrow">Q3 · MCQ</span><span class="sticker advanced">ADVANCED</span></div>
+    <div style="font-weight:600;font-size:16px;margin-top:10px;line-height:1.35">Why is dilatation of the left pampiniform plexus commoner on the left?</div>
+    <div class="opt"><span class="k">A</span>Left kidney lies higher</div><div class="opt ok"><span class="k">B</span>Left gonadal vein → left renal vein</div><div class="opt"><span class="k">C</span>Left renal artery is an end artery</div></div>
+  <div class="card c2"><span class="eyebrow">Hilum · front → back</span><div style="font-family:var(--font-display);font-weight:900;font-size:21px;margin-top:6px;white-space:nowrap">Vein · Artery · Pelvis</div></div>
+  <div class="bubble c3"><b>Not yet — </b>what lies behind the renal vein?</div>
+</div></body></html>
